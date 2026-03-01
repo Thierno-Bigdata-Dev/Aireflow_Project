@@ -1,11 +1,11 @@
 # OpenWeatherMap Data Pipeline with Apache Airflow (TP2)
 
-## 📌 Description du Projet
+## Description du Projet
 Ce projet est une pipeline de données (ETL) orchestrée par **Apache Airflow**. Il extrait des données météo en temps réel depuis l'API **OpenWeatherMap**, effectue plusieurs transformations, et charge les résultats dans une base de données **SQLite**.
 
 Ce projet a été réalisé dans le cadre du **TP2 de Data Engineering**.
 
-## 🚀 Fonctionnalités
+## Fonctionnalités
 - **Extraction** : Récupération de 9 variables clés (température, humidité, vent, etc.) via l'API OpenWeatherMap.
 - **Transformation** : 
     - Conversion Kelvin vers Celsius.
@@ -15,7 +15,7 @@ Ce projet a été réalisé dans le cadre du **TP2 de Data Engineering**.
 - **Chargement** : Stockage persistant dans une base SQLite (`weather_data.db`).
 - **Orchestration** : DAG Airflow planifié toutes les heures avec gestion des erreurs et des retries.
 
-## 🛠️ Installation et Configuration
+## Installation et Configuration
 
 ### Prérequis
 - Python 3.10+
@@ -33,7 +33,7 @@ Ce projet a été réalisé dans le cadre du **TP2 de Data Engineering**.
    ```bash
    uv venv
    source .venv/bin/activate
-   uv pip install apache-airflow requests pandas python-dotenv pendulum
+   uv add apache-airflow requests pandas python-dotenv pendulum
    ```
 
 3. **Variables d'environnement** :
@@ -48,13 +48,13 @@ Ce projet a été réalisé dans le cadre du **TP2 de Data Engineering**.
    airflow standalone
    ```
 
-## 📊 Utilisation
+## Utilisation
 1. Accédez à l'interface Airflow : `http://localhost:8080`.
 2. Connectez-vous avec l'utilisateur `admin` (mot de passe généré dans `standalone_admin_password.txt`).
 3. Activez le DAG `openweather_etl_pipeline`.
 4. Cliquez sur **Trigger DAG** pour lancer l'extraction manuellement.
 
-## 📁 Structure du Projet
+## Structure du Projet
 ```text
 .
 ├── dags/
@@ -65,8 +65,8 @@ Ce projet a été réalisé dans le cadre du **TP2 de Data Engineering**.
 └── .gitignore                # Fichiers à exclure de Git
 ```
 
-## 🔒 Sécurité
+## Sécurité
 Conformément aux bonnes pratiques, la clé API n'est **jamais stockée en dur** dans le code. Elle est chargée dynamiquement depuis le fichier `.env`.
 
 ---
-*Réalisé par [Votre Nom]*
+*Réalisé par Thierno Hady Diaw*
