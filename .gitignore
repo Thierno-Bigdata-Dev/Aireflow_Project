@@ -1,0 +1,11 @@
+# Airflow files
+standalone_admin_password.txt
+airflow.cfg
+airflow.db
+logs/
+webserver_config.py
+.venv/
+venv/
+__pycache__/
+*.db
+.env
